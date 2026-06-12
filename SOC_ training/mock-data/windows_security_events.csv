@@ -1,0 +1,24 @@
+_time,event_id,event_name,user,host,src_ip,logon_type,status,details
+2026-06-08T09:12:11,4625,Failed logon,j.salem,WKST-044,203.0.113.45,3,Failure,Bad password
+2026-06-08T09:12:35,4625,Failed logon,j.salem,WKST-044,203.0.113.45,3,Failure,Bad password
+2026-06-08T09:13:02,4625,Failed logon,j.salem,WKST-044,203.0.113.45,3,Failure,Bad password
+2026-06-08T09:13:29,4625,Failed logon,j.salem,WKST-044,203.0.113.45,3,Failure,Bad password
+2026-06-08T09:14:05,4625,Failed logon,j.salem,WKST-044,203.0.113.45,3,Failure,Bad password
+2026-06-08T09:14:41,4625,Failed logon,j.salem,WKST-044,203.0.113.45,3,Failure,Bad password
+2026-06-08T09:15:10,4625,Failed logon,j.salem,WKST-044,203.0.113.45,3,Failure,Bad password
+2026-06-08T09:15:55,4625,Failed logon,j.salem,WKST-044,203.0.113.45,3,Failure,Bad password
+2026-06-08T09:16:20,4625,Failed logon,j.salem,WKST-044,203.0.113.45,3,Failure,Bad password
+2026-06-08T09:17:03,4625,Failed logon,j.salem,WKST-044,203.0.113.45,3,Failure,Bad password
+2026-06-08T09:19:08,4624,Successful logon,j.salem,WKST-044,203.0.113.45,3,Success,Success after failures
+2026-06-08T10:03:14,4624,Successful logon,it.admin,SRV-APP-02,10.10.5.20,10,Success,Approved maintenance window
+2026-06-08T10:07:44,7045,Service installed,it.admin,SRV-APP-02,10.10.5.20,,Success,PSEXESVC installed during approved maintenance
+2026-06-08T12:42:10,4625,Failed logon,f.khan,VPN-GW-01,203.0.113.88,3,Failure,Bad password
+2026-06-08T12:42:18,4625,Failed logon,f.khan,VPN-GW-01,203.0.113.88,3,Failure,Bad password
+2026-06-08T12:42:30,4625,Failed logon,a.hassan,VPN-GW-01,203.0.113.88,3,Failure,Bad password
+2026-06-08T12:42:41,4625,Failed logon,s.ibrahim,VPN-GW-01,203.0.113.88,3,Failure,Bad password
+2026-06-08T12:42:58,4625,Failed logon,l.nasser,VPN-GW-01,203.0.113.88,3,Failure,Bad password
+2026-06-08T13:04:12,4624,Successful logon,svc_backup,SRV-FILE-01,10.20.8.14,10,Success,Service account used RDP
+2026-06-08T14:02:51,4720,User account created,unknown.admin,DC-01,10.20.8.19,,Success,New account temp_admin created
+2026-06-08T14:03:20,4732,Added to local group,unknown.admin,DC-01,10.20.8.19,,Success,temp_admin added to Administrators
+2026-06-08T16:21:09,4624,Successful logon,n.omar,IDP,185.10.20.30,3,Success,Login from Riyadh
+2026-06-08T16:33:11,4624,Successful logon,n.omar,IDP,198.51.100.90,3,Success,Login from distant location using new browser
