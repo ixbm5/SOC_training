@@ -4,14 +4,15 @@ This pack turns the 7-day plan into practical materials you can use for 2-3 hour
 
 ## How to Use It
 
-1. Start with `daily-schedule.md`.
-2. Use `alert-triage-checklist.md` every time you practice an alert.
-3. Study `log-cheat-sheet.md`, `network-web-template.md`, and `siem-query-starter.md`.
-4. Use `splunk-practice-lab.md` with the CSV files in `mock-data/`.
-5. Use `wireshark-practice.md` for network investigation practice.
-6. Use `soc-l1-playbook.md` for common alert workflows.
-7. Practice writing notes with `incident-note-templates.md`.
-8. Finish with `mock-soc-shift.md`.
+1. Read `grc-awareness.md` once before you start. One habit to carry through the whole week.
+2. Start with `daily-schedule.md`.
+3. Use `alert-triage-checklist.md` every time you practice an alert.
+4. Study `log-cheat-sheet.md`, `network-web-template.md`, and `siem-query-starter.md`.
+5. Use `splunk-practice-lab.md` with the CSV files in `mock-data/`.
+6. Use `wireshark-practice.md` for network investigation practice.
+7. Use `soc-l1-playbook.md` for common alert workflows.
+8. Practice writing notes with `incident-note-templates.md`, including the Compliance flag line on every note.
+9. Finish with `mock-soc-shift.md`.
 
 ## Mock Data Included
 
@@ -29,8 +30,9 @@ By the end of the week, you should be able to:
 - Identify the affected user, host, IP, process, or mailbox.
 - Collect enough evidence before escalating.
 - Separate false positives from suspicious behavior.
+- Flag when an alert touches personal data, a privileged account, or a recurring exception.
 - Write clean incident notes.
-- Ask useful first-day questions.
+- Ask useful first-day questions, including which compliance framework your SOC follows.
 - Search or inspect mock SIEM data.
 - Recognize basic Wireshark/network evidence.
 
