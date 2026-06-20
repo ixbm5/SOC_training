@@ -35,6 +35,8 @@ False positive / benign / suspicious / likely malicious / confirmed malicious.
 
 Reason:
 
+Compliance flag: none / personal data / privileged access / recurring exception
+
 ### Recommended Next Step
 
 Close / monitor / escalate.
